@@ -28,6 +28,8 @@ setup(
             "first_node = my_robot_controller.my_first_node:main",
             "draw_circle = my_robot_controller.circle_driver:main",
             "pose_listener = my_robot_controller.pose_listener:main",
+            "wall_stop = my_robot_controller.wall_stop:main",
+            "draw_spiral = my_robot_controller.spiral_driver:main",
         ],
     },
 )
