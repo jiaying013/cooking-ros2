@@ -30,6 +30,7 @@ setup(
             "pose_listener = my_robot_controller.pose_listener:main",
             "wall_stop = my_robot_controller.wall_stop:main",
             "draw_spiral = my_robot_controller.spiral_driver:main",
+            "anti_collision = my_robot_controller.anti_collision:main",
         ],
     },
 )
