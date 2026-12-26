@@ -50,11 +50,11 @@ class AntiCollision(Node):
 
         if pose.x > 5.5 and self.previous_x <= 5.5: 
             self.get_logger().info("Set colour to red!")
-            self.call_set_pen_service(255, 0, 0, 3, 0)
+            self.call_set_pen_service(255, 0, 0, 3, int(self.near_wall))
             self.previous_x = pose.x
         elif pose.x <= 5.5 and self.previous_x > 5.5:
             self.get_logger().info("Set colour to green!")
-            self.call_set_pen_service(0, 255, 0, 3, 0)
+            self.call_set_pen_service(0, 255, 0, 3, int(self.near_wall))
             self.previous_x = pose.x
 
     #call service
