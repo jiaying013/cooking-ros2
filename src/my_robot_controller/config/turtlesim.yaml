@@ -1,0 +1,5 @@
+turtlesim:
+  ros__parameters:
+    background_r: 30
+    background_g: 30
+    background_b: 60
